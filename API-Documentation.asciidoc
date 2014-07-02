@@ -22,7 +22,7 @@ In the spec test file is:
 
 In the controller is:
 
-`  #GET /api/profile?schema=
+`#GET /api/profile?schema=
   #
   #Get the user profile with attributes limited to just those chosen by app owner during app registration in schema format.
   #
