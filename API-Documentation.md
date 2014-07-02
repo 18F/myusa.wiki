@@ -58,7 +58,7 @@ In the controller is:
 
 These additions to the controller and rspec file produce the following blueprint file:
 
-'''ruby
+```ruby
 # Group Profile
 
 
@@ -116,4 +116,4 @@ Get the user profile with attributes limited to just those chosen by app owner d
       "uid": "4c108bd5-2042-421b-b09f-4a004dbd441d",
       "id": "4c108bd5-2042-421b-b09f-4a004dbd441d"
     }
-'''
+```
