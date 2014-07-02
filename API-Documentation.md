@@ -18,23 +18,23 @@ The following is an example from the code for the Profile API.
 
 In the spec test file is:
 
-`  describe "Group Profile" do
-    before do
-       @token = build_access_token(@app)
+`describe "Group Profile" do
+  before do
+     @token = build_access_token(@app)
+  end
+  describe "GET /api/profile?schema=" do
+    it "Get the user profile with limited attributes, schema true" do
+      response = get "/api/profile", {"schema" => "true"}, {'HTTP_AUTHORIZATION' => "Bearer #{@token}"}
+      expect(response.status).to eq 200
     end
-    describe "GET /api/profile?schema=" do
-      it "Get the user profile with limited attributes, schema true" do
-        response = get "/api/profile", {"schema" => "true"}, {'HTTP_AUTHORIZATION' => "Bearer #{@token}"}
-        expect(response.status).to eq 200
-      end
+  end
+  describe "GET /api/profile" do
+    it "Get the user profile with all attributes" do
+       response = get "/api/profile", nil, {'HTTP_AUTHORIZATION' => "Bearer #{@token}"}
+       expect(response.status).to eq 200
     end
-    describe "GET /api/profile" do
-      it "Get the user profile with all attributes" do
-         response = get "/api/profile", nil, {'HTTP_AUTHORIZATION' => "Bearer #{@token}"}
-         expect(response.status).to eq 200
-      end
-    end
-  end`
+  end
+end`
 
 In the controller is:
 
