@@ -117,3 +117,7 @@ Get the user profile with attributes limited to just those chosen by app owner d
       "id": "4c108bd5-2042-421b-b09f-4a004dbd441d"
     }
 ```
+
+The rendered markdown looks like this:
+
+![](https://github.com/18F/myusa-server/blob/devel/public/profile_api_html_screenshot.png)
