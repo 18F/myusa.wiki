@@ -19,7 +19,7 @@ The following is an example from the code for the Profile API.
 In the spec test file is:
 
 <code>
- describe "Group Profile" do
+ 'describe "Group Profile" do
    before do
       @token = build_access_token(@app)
    end
@@ -35,7 +35,7 @@ In the spec test file is:
         expect(response.status).to eq 200
      end
    end
-  end
+  end'
 </code>
 
 In the controller is:
