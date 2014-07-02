@@ -18,7 +18,17 @@ The following is an example from the code for the Profile API.
 
 In the spec test file is:
 
+`#GET /api/profile?schema=
+#
+#Get the user profile with attributes limited to just those chosen by app owner during app registration in schema format.
+#
+# + Parameters
+#
+#  + schema (required, boolean, `true`)
 
+#GET /api/profile
+#
+#Get the user profile with attributes limited to just those chosen by app owner during app registration.`
 
 In the controller is:
 
