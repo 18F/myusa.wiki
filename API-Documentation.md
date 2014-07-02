@@ -20,11 +20,19 @@ The API documentation relies on [Aglio](https://github.com/danielgtaylor/aglio) 
 
 The API documentation is generated from `rspec` test files and the Rails controllers.  By modifying these files, API documentation can be automatically generated.
 
-To generate the API doc, each API rspec test needs to start with a `describe Group 'ControllerClass'` with each individual test starting with a `describe GET/POST/PUT 'url'`. Additional information for each test is included in the controller by starting the comment group with the "describe url" of the rspec test.
+To generate the API doc, each API rspec test needs to start with a `describe Group 'ControllerClass'` with each individual test starting with a `describe GET/POST/PUT 'url'`. Additional information for each test is included in the controller by starting the comment group with the `describe url` of the rspec test.
 
-After the controller and rspec files are modified, the rspec tests must be run. This will generate blueprint `.md` files in the api_docs folder. The content of the various `.md` files are combined into a single `.md` file along with explanatory intro text. This file should be placed in the `/public/developer` folder. Aglio is then run in the terminal to generate the final `.html` file. The Aglio command line to process the `api.md` file looks like the following:
+After the controller and rspec files are modified, the rspec tests must be run. This will generate blueprint `.md` files in the `/api_docs` folder.
+
+```sh
+rspec
+```
+
+The content of the various `.md` files are combined into a single `.md` file along with explanatory intro text. This file should be placed in the `/public/developer` folder. Aglio is then run in the terminal to generate the final `.html` file. The Aglio command line to process the `api.md` file looks like the following:
  
-```aglio -i public/developer/api.md -o public/developer/api.html```
+```sh
+aglio -i public/developer/api.md -o public/developer/api.html
+```
 
 The following is an example from the code for the Profile API.
 
