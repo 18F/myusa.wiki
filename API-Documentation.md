@@ -56,7 +56,7 @@ In the controller is:
 ```
 
 
-These additions to the controller and rspec file produce the following blueprint file:
+These additions to the controller and rspec file produce the following blueprint file after running the rspec test:
 
 ```ruby
 # Group Profile
