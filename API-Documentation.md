@@ -18,9 +18,7 @@ The following is an example from the code for the Profile API.
 
 In the spec test file is:
 
-`describe "Group Profile" do
-before do
-@token = build_access_token(@app)
+`describe "Group Profile" do before do @token = build_access_token(@app)
 `
 
 In the controller is:
