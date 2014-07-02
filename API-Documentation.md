@@ -120,4 +120,4 @@ Get the user profile with attributes limited to just those chosen by app owner d
 
 The rendered markdown looks like this:
 
-![](https://github.com/18F/myusa-server/blob/devel/public/profile_api_html_screenshot.png)
+![](https://github.com/18F/myusa-server/raw/devel/public/profile_api_html_screenshot.png)
