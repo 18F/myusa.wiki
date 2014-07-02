@@ -8,9 +8,9 @@ API doc generation requires modification to the controller and rpsec files as ex
 
 # How to generate documetation
 
-To generate the API doc each API rspec test needs to start with a describe "Group 'ControllerClass'" with each individual test starting with a describe "GET/POST/PUT 'url'". Additional information for each test is included in the controller by starting the comment group with the url describe of the test.
+To generate the API doc, each API rspec test needs to start with a "describe Group 'ControllerClass'" with each individual test starting with a "describe GET/POST/PUT 'url'". Additional information for each test is included in the controller by starting the comment group with the "describe url" of the rspec test.
 
-After the controller and rspec files are modified, the rspec tests are run. This will generate blueprint .md files in the api_docs folder. The content of the various .md files should be combined into a single .md file along with explanatory intro text. This file should be placed in a folder in /public such as developer. Aglio is then run in the terminal to generate the DOC .html file. A typical Anglio command line could look like the following:
+After the controller and rspec files are modified, the rspec tests are run. This will generate blueprint .md files in the api_docs folder. The content of the various .md files are combined into a single .md file along with explanatory intro text. This file should be placed in the /public/developer folder. Aglio is then run in the terminal to generate the DOC .html file. The Anglio command line to process the api.md file looks like the following:
  
 aglio -i public/developer/api.md -o public/developer/api.html
 
