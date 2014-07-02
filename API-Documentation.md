@@ -22,6 +22,16 @@ In the spec test file is:
 
 In the controller is:
 
-
+`  #GET /api/profile?schema=
+  #
+  #Get the user profile with attributes limited to just those chosen by app owner during app registration in schema format.
+  #
+  # + Parameters
+  #
+  #  + schema (required, boolean, `true`)
+  
+  #GET /api/profile
+  #
+  #Get the user profile with attributes limited to just those chosen by app owner during app registration.`
 
 These additions to the controller and rspec file produce the following 
