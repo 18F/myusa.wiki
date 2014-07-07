@@ -28,10 +28,10 @@ After the controller and rspec files are modified, the rspec tests must be run. 
 rspec
 ```
 
-The content of the various `.md` files are combined into a single `.md` file along with explanatory intro text. This file should be placed in the `/public/developer` folder. Aglio is then run in the terminal to generate the final `.html` file. The Aglio command line to process the `api.md` file looks like the following:
+To generate the documentation html file there is a script that will combine an introductory markdown file (public/developer/api_doc.md) and every blueprint markdown file in the /api_docs directory and render the markdown into html using Aglio
  
 ```sh
-aglio -i public/developer/api.md -o public/developer/api.html
+ruby scripts/make_api_md.rb
 ```
 
 The following is an example from the code for the Profile API.
