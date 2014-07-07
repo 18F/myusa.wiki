@@ -28,7 +28,7 @@ After the controller and rspec files are modified, the rspec tests must be run. 
 rspec
 ```
 
-To generate the documentation html file there is a script that will combine an introductory markdown file (public/developer/api_doc.md) and every blueprint markdown file in the /api_docs directory and render the markdown into html using Aglio
+To generate the documentation html file there is a script that will combine an introductory markdown file (public/developer/api_doc.md) and every blueprint markdown file in the /api_docs directory and render the markdown into html using Aglio.
  
 ```sh
 ruby scripts/make_api_md.rb
