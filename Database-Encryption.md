@@ -57,6 +57,8 @@ In most cases, the encryption and decryption is transparent to the developer.  T
 * When the encryption key is changed, a database migration must be performed to decrypt and re-encrypt each field of each row of data
 * When writing scripts for the database, the fields are prefixed with `encrypted_`, e.g. "encrypted_first_name"
 
+Since all of the encryption/decryption is done within the application, there are no special ties to a particular database, and no special configuration or compatibility concerns for the database.  However, if data is to be processed by an external application or analytics tool directly through the database, a similar decryption scheme (using the same key) would have to be used.  This methodology of accessing data is discouraged, expecially since the application provides its own API for securely accessing Profile data.
+
 
 # How do database migrations work with encryption?
 
