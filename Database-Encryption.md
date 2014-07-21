@@ -8,7 +8,7 @@ Data is encrypted by the application on a field-by-field basis.  Currently, we u
 
 # How Encryption Works
 
-A Ruby on Rails Gem called [attr_encrypted](https://github.com/attr-encrypted/attr_encrypted) provides the code to automatically encrypt and decrypt fields marked in the Ruby source as requiring encryption.  Likewise, the database columns are named with a prefix of "encrypted_", such as "encrypted_first_name".  As records are read from the database they are decrypted when accessed in memory.  For example, when a Profile record is loaded, as it is being processed to respond to an API call, the individual fields are decrypted.  This is triggered by the call in the model for the data.  Likewise, when the record is being sritten to the database, the encryption is triggered for fields that were changed.
+A Ruby on Rails Gem called [attr_encrypted](https://github.com/attr-encrypted/attr_encrypted) provides the code to automatically encrypt and decrypt fields marked in the Ruby source as requiring encryption.  Likewise, the database columns are named with a prefix of "encrypted_", such as "encrypted_first_name".  As records are read from the database they are decrypted when accessed in memory.  For example, when a Profile record is loaded, as it is being processed to respond to an API call, the individual fields are decrypted.  This is triggered by the call in the model for the data.  Likewise, when the record is being written to the database, the encryption is triggered for fields that were changed.
 
 The encryption key is read by the application as the application is started so that it will be available by the runtime code.
 
