@@ -44,8 +44,7 @@ The list of fields currently being encrypted are:
 
 # Tools Used to do the Encryption
 
-A Ruby on Rails Gem called [attr_encrypted](https://github.com/attr-encrypted/attr_encrypted) provides the code to automatically encrypt and decrypt fields m
-arked in the Ruby source as requiring encryption.
+A Ruby on Rails Gem called [attr_encrypted](https://github.com/attr-encrypted/attr_encrypted) provides the code to automatically encrypt and decrypt fields marked in the Ruby source as requiring encryption.  
 
 
 # What Encryption Means for Developers
