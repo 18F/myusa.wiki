@@ -60,7 +60,7 @@ In most cases, the encryption and decryption is transparent to the developer.  T
 Since all of the encryption/decryption is done within the application, there are no special ties to a particular database, and no special configuration or compatibility concerns for the database.  However, if data is to be processed by an external application or analytics tool directly through the database, a similar decryption scheme (using the same key) would have to be used.  This methodology of accessing data is discouraged, expecially since the application provides its own API for securely accessing Profile data.
 
 
-# How do Database Migrations Work with Encryption?
+# Database Migrations
 
 Normal database migrations are unaffected.  There are a pair of migrations already written to handle adding and removing the encrypted fields.  These migrations may be copied and customized for the following scenarios:
 
