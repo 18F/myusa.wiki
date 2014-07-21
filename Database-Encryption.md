@@ -1,0 +1,70 @@
+This document provides an overview of how MyUSA uses encryption to ensure the integrity of sensitive data entered by users as well as to comply with Government regulations and policies.  The primary goal of the encryption is to protect sensitive data from being obtained through attacks on the database itself and to prevent the database administrator from having access to sensitive data.
+
+
+# Field Level Encryption
+
+Data is encrypted by the application on a field-by-field basis.  Currently, we use a single encryption key for the database, but each field is encrypted separately.
+
+
+# How Encryption Works
+
+A Ruby on Rails Gem called [https://github.com/attr-encrypted/attr_encrypted](attr_encrypted) provides the code to automatically encrypt and decrypt fields marked in the Ruby source as requiring encryption.  Likewise, the database columns are named with a prefix of "encrypted_", such as "encrypted_first_name".  As records are read from the database they are decrypted when accessed in memory.  For example, when a Profile record is loaded, as it is being processed to respond to an API call, the individual fields are decrypted.  This is triggered by the call in the model for the data.  Likewise, when the record is being sritten to the database, the encryption is triggered for fields that were changed.
+
+The encryption key is read by the application as the application is started so that it will be available by the runtime code.
+
+
+# Symmetric Key Encryption
+
+The key used for encryption is a single symmetric key.  The key is used by the aes-256-cbc algorithm for both encryption and decryption.
+
+
+# Fields Currently Being Encrypted
+
+The list of fields currently being encrypted are:
+
+* Title
+* First_name
+* Middle_name
+* Last_name
+* Suffix
+* Address
+* Address2
+* City
+* State
+* Zip
+* Gender
+* Marital Status
+* Is Parent
+* Is Student
+* Is Veteran
+* Is Retired
+* Mobile
+* Phone
+
+
+# Tools Used to do the Encryption
+
+A Ruby on Rails Gem called [https://github.com/attr-encrypted/attr_encrypted](attr_encrypted) provides the code to automatically encrypt and decrypt fields m
+arked in the Ruby source as requiring encryption.
+
+
+# What Encryption Means for Developers
+
+In most cases, the encryption and decryption is transparent to the developer.  The Gem handles the encryption/decryption behind the scenes.  The cases where a developer would be impacted are:
+
+* When upgrading the version of Ruby or Rails, the attr_encrypted Gem should be updated to maintain compatibility
+* During initial deployment, the key must be set correctly where the application can find it
+* When encrypted fields are changed/added/removed, they must be listed in the Model as being encrypted fields (add: `attr_encrypted: <name of attribute>, key: :key, marshal: true`)
+* When the encryption key is changed, a database migration must be performed to decrypt and re-encrypt each field of each row of data
+* When writing scripts for the database, the fields are prefixed with `encrypted_`, e.g. "encrypted_first_name"
+
+
+# How do database migrations work with encryption?
+
+Normal database migrations are unaffected.  There are a pair of migrations already written to handle adding and removing the encrypted fields.  These migrations may be copied and customized for the following scenarios:
+
+* Changing a field from encrypted to unencrypted
+* Changing a field from unencrypted to encrypted
+* Changing the encryption key
+* Changing the Gem or methodology of encrypting fields
+
