@@ -46,6 +46,7 @@ The list of fields currently being encrypted are:
 
 A Ruby on Rails Gem called [attr_encrypted](https://github.com/attr-encrypted/attr_encrypted) provides the code to automatically encrypt and decrypt fields marked in the Ruby source as requiring encryption.  
 
+Internally, the Gem provides access to a number of different symmetric-key encryption algorithms.  We are using `aes-256-cbc` ([AES 256-bit Cipher-Block-Chaining](http://en.wikipedia.org/wiki/Advanced_Encryption_Standard)).
 
 # What Encryption Means for Developers
 
