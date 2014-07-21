@@ -23,9 +23,9 @@ The key used for encryption is a single symmetric key.  The key is used by the a
 The list of fields currently being encrypted are:
 
 * Title
-* First_name
-* Middle_name
-* Last_name
+* First Name
+* Middle Name
+* Last Name
 * Suffix
 * Address
 * Address2
