@@ -52,13 +52,17 @@ Internally, the Gem provides access to a number of different symmetric-key encry
 
 In most cases, the encryption and decryption is transparent to the developer.  The Gem handles the encryption/decryption behind the scenes.  The cases where a developer would be impacted are:
 
-* When upgrading the version of Ruby or Rails, the attr_encrypted Gem should be updated to maintain compatibility
+* When upgrading the version of Ruby or Rails, the `attr_encrypted` Gem should be updated to maintain compatibility
 * During initial deployment, the key must be set correctly where the application can find it
 * When encrypted fields are changed/added/removed, they must be listed in the Model as being encrypted fields (add: `attr_encrypted: <name of attribute>, key: :key, marshal: true`)
 * When the encryption key is changed, a database migration must be performed to decrypt and re-encrypt each field of each row of data
-* When writing scripts for the database, the fields are prefixed with `encrypted_`, e.g. "encrypted_first_name"
+* The attributes are actually virtual columns, prefixed with `encrypted_`.
+* All fields are of type `string` to store the encrypted values.
+* When writing scripts for the database, the fields are prefixed with `encrypted_`, e.g. `encrypted_first_name`.
+* Loss of the encryption key would result in the loss of all of the data.
+* When using the model to access fields, the encryption is transparent, since the attributes are virtual columns and the Gem takes care of encrypting and decrypting automatically.
 
-Since all of the encryption/decryption is done within the application, there are no special ties to a particular database, and no special configuration or compatibility concerns for the database.  However, if data is to be processed by an external application or analytics tool directly through the database, a similar decryption scheme (using the same key) would have to be used.  This methodology of accessing data is discouraged, expecially since the application provides its own API for securely accessing Profile data.
+Since all of the encryption/decryption is done within the application, there are no special ties to a particular database, and no special configuration or compatibility concerns for the database.  However, if data is to be processed by an external application or analytics tool directly through the database, a similar decryption scheme (using the same key) would have to be used.  This methodology of accessing data is discouraged, especially since the application provides its own API for securely accessing Profile data.
 
 
 # Database Migrations
