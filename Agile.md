@@ -31,6 +31,10 @@ Issues are classified into one of the following needs:
 1. **Test** (or QA) -- The implementation is ready for QA and someone to sign off
 1. **Acceptance** -- The PR has been accepted and the original issue can be accepted by another team member
 
+# Story Acceptance
+
+Stories should be accepted by the product owner (in the case of user stories) or another team member or original requestor (in the case of tasks).  Stories must be marked as waiting for **Acceptance** with the labels.  Then, the accepting person should assign the story to themselves, and accept or reject, and apply the resulting labels (if reject) or close the issue (if accept).
+
 # Prioritization
 
 We use the `P#` method of prioritization where `P0` is the most important issue and `P3` is of lowest importance.  The priorities can generally be thought of as follows:
@@ -55,9 +59,11 @@ There are a few **special types**:
 
 ## Issue assignment and blocking
 
-When you are working on a story, be sure to **assign** yourself to the issue.  Please remove the `unassigned` label.  When your part of the story is finished, clear your assignment and remove the `unassigned` label.
+When you are working on a story, be sure to **assign** yourself to the issue.
 
 If you are **blocked** on someone or something else on an issue, please add the `blocked` label.  Remove it when the block is no longer an issue.
+
+If an issue needs attention, apply the **attention** label which indicates an action must be taken.
 
 ## What about the backlog?
 
