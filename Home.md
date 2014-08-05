@@ -10,4 +10,4 @@ Documentation, tips, and tricks for running MyUSA.
 * [Database encryption](wiki/Database-Encryption) - How database encryption works and how to deal with migrations
 
 # Product Specs
-* [User Authentication Workflow](wiki/Flow) - How users authenticate with MyUSA using a variety of mechanisms, options, and workflows
+* [User Authentication Workflow](wiki/User-Authentication-Workflow) - How users authenticate with MyUSA using a variety of mechanisms, options, and workflows
