@@ -4,3 +4,10 @@ Documentation, tips, and tricks for running MyUSA.
 
 * [Development process](wiki/Agile) - How we use an agile process to implement MyUSA
 * [Issue Colors](wiki/Issue-Tag-Colors) - The colors we use to highlight issue categories
+
+# Development
+
+* [Database encryption](wiki/Database-Encryption) - How database encryption works and how to deal with migrations
+
+# Product Specs
+* [User Authentication Workflow](wiki/Flow) - How users authenticate with MyUSA using a variety of mechanisms, options, and workflows
