@@ -10,4 +10,10 @@ Documentation, tips, and tricks for running MyUSA.
 * [Database encryption](wiki/Database-Encryption) - How database encryption works and how to deal with migrations
 
 # Product Specs
+
 * [User Authentication Workflow](wiki/User-Authentication-Workflow) - How users authenticate with MyUSA using a variety of mechanisms, options, and workflows
+
+# Legal stuff
+
+* [Terms of Service](wiki/Terms-of-Service) - The MyUSA Terms of Service for use of [my.usa.gov](https://my.usa.gov)
+* [License](LICENSE.md) - MyUSA is in the public domain and follows CC0 1.0 Universal public domain dedication
