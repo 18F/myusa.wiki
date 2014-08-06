@@ -52,6 +52,8 @@ Pull requests must be code-reviewed by another member of the team.  Note that yo
 
 Final approval and integration of a pull request should be completed after both performing a code reviewing and verifying that the functionality matches the description and/or relevant stories/issues.
 
+Contributions must follow our [contribution guidelines](https://github.com/18F/myusa/blob/devel/CONTRIBUTING.md), including using the [git-flow model](http://nvie.com/posts/a-successful-git-branching-model/) for naming contribution branches.  We name our branches `feature/foo`, `hotfix/bar`, and `task/baz`.
+
 # Prioritization
 
 We use the `P#` method of prioritization where `P0` is the most important issue and `P3` is of lowest importance.  The priorities can generally be thought of as follows:
