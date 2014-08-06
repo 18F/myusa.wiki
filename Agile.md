@@ -29,11 +29,28 @@ Issues are classified into one of the following needs:
 1. **Development** (or Dev) -- Implementation of the design
 1. **Pull Request** (or PR) -- The implementation is underway and ready for feedback.  Note that implementations need not be complete to PR; the PR can be used to revise and get feedback on an in-progress implementation
 1. **Test** (or QA) -- The implementation is ready for QA and someone to sign off
-1. **Acceptance** -- The PR has been accepted and the original issue can be accepted by another team member
+1. **Acceptance** (or Accept) -- The PR has been accepted and the original issue can be accepted by another team member
 
 # Story Acceptance
 
-Stories should be accepted by the product owner (in the case of user stories) or another team member or original requestor (in the case of tasks).  Stories must be marked as waiting for **Acceptance** with the labels.  Then, the accepting person should assign the story to themselves, and accept or reject, and apply the resulting labels (if reject) or close the issue (if accept).
+Stories should be accepted by the product owner (in the case of user stories) or another team member or original requestor (in the case of tasks).
+
+Stories must be marked as waiting for **Acceptance** with the `accept` label.  The accepting person should:
+
+1. Assign the story to themselves
+1. Accept or reject
+1. Always comment on the story's state, tag contributors, or :+1: reviewed and accepted stories
+1. Apply the resulting labels (if reject) or close the issue (if accept)
+
+# Pull Requests
+
+The norm is a `1 story = 1 pull request`.  Only in exceptional cases should you put more than one story into a pull requests.
+
+Pull requests may be started before code is complete, in order to faciliate a discussion.  Please mark that the pull request is in development and not yet ready by using the `devel` label.
+
+Pull requests must be code-reviewed by another member of the team.  Note that you cannot accept your own pull requests.  If a request is ready for review, please use the `accept` label.
+
+Final approval and integration of a pull request should be completed after both performing a code reviewing and verifying that the functionality matches the description and/or relevant stories/issues.
 
 # Prioritization
 
