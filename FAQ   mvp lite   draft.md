@@ -20,10 +20,11 @@ Reusing the page styling and navigation of the api sections
 <dd>Standard text costs vary depending on your plan and provider. Contact your mobile phone provide for details.</dd>
 <dt>What is 2-step verification?</dt>
 <dd>?? Do we need this now?</dd>
-
+</dl>
 
 ## Developer Questions
 
+<dl>
 <dt>What is MyUSA?</dt>
 <dd>MyUSA reusable platform for agencies to rapidly build government services provides a set of online services to participating Federal agencies through an “API”, or application programming interface -- which is just a common language for two websites to talk to each other.</dd>
 
