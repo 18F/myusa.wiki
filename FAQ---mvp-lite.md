@@ -1,5 +1,5 @@
 # FAQ
-Reusing the page styling and navigation of the 
+Reusing the page styling and navigation of the api sections
 ## MyUSA Account Questions
 * What is MyUSA?
 > MyUSA is an simpler way for people to sign in to and register with government websites; allowing them to manage their interactions with greater ease and control.
