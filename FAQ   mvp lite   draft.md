@@ -10,7 +10,7 @@ Reusing the page styling and navigation of the api sections
 <dd>You can use your MyUSA account with any of our partners. Currently we are in <a>BETA</a> programs with <list partners> and are continually finding new partners.</dd>
 <dt>How do I delete my account?</dt>
 <dd>If at any point you would like to delete your MyUSA account, you may do so on your <a>settings page</a>.</dd>
-<dt>How do I turn off an application? *&lt;- needs different verbiage* -&gt;</dt>
+<dt>How do I turn off an application? <emp>*needs different verbiage*</emp></dt>
 <dd>*needs answer*</dd>
 <dt>What does it mean that MyUSA is in BETA?</dt>
 <dd>Beta means that MyUSA is not completely finished but that it will still do what it is supposed to do.</dd>
