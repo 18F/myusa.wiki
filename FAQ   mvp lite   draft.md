@@ -45,3 +45,10 @@ Reusing the page styling and navigation of the api sections
 
 # Contact Us
 *We can reuse the contact form from the home page.*
+
+# Attributions
+
+- [Paper Airplane designed by Joris Hoogendoorn from the Noun Project](http://thenounproject.com/term/paper-airplane/42939/)
+- [Identification designed by Mark Shorter from the Noun Project](http://thenounproject.com/term/identification/64054/)
+- [Map designed by Alen Krummenacher from the Noun Project](http://thenounproject.com/term/map/38593/)
+- [Compass designed by Mister Pixel from the Noun Project](http://thenounproject.com/term/compass/34570/)
