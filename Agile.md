@@ -24,12 +24,12 @@ A new issue can be proposed by a member of the team or the public.  The product 
 
 Issues are classified into one of the following needs:
 
-1. **Discovery** -- Exploration of the problem space and conducting user research
+1. **Discovery** -- Exploration of the problem space, ideation, and exploring solution feasibility
+1. **Research** -- Conducting users needs studies and user research
 1. **Design** -- Drafting solutions, architecture, creative materials, and specifications
 1. **Development** (or Dev) -- Implementation of the design
 1. **Pull Request** (or PR) -- The implementation is underway and ready for feedback.  Note that implementations need not be complete to PR; the PR can be used to revise and get feedback on an in-progress implementation
-1. **Test** (or QA) -- The implementation is ready for QA and someone to sign off
-1. **Acceptance** (or Accept) -- The PR has been accepted and the original issue can be accepted by another team member
+1. **Acceptance** (or Accept) -- The PR has been accepted and the original issue can be accepted by another team member that verifies the functionality
 
 # Story Acceptance
 
@@ -50,7 +50,7 @@ Pull requests may be started before code is complete, in order to faciliate a di
 
 Pull requests must be code-reviewed by another member of the team.  Note that you cannot accept your own pull requests.  If a request is ready for review, please use the `accept` label.
 
-Final approval and integration of a pull request should be completed after both performing a code reviewing and verifying that the functionality matches the description and/or relevant stories/issues.
+Final approval and integration of a pull request should be completed after both performing a code reviewing and verifying that the functionality matches the description and/or relevant stories/issues.  The code should also pass all unit and integration tests, often automated with CI.
 
 Contributions must follow our [contribution guidelines](https://github.com/18F/myusa/blob/devel/CONTRIBUTING.md), including using the [git-flow model](http://nvie.com/posts/a-successful-git-branching-model/) for naming contribution branches.  We name our branches `feature/foo`, `hotfix/bar`, and `task/baz`.
 
