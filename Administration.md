@@ -13,5 +13,7 @@ When developing for MyUSA, you may find it helpful to be an administrator.  To e
   `User.find(1).has_role!(:admin)`
 
 Questions:
+
 1. How do you un-make someone an admin?
+
 1. What does this change to in the next rev of roles?
