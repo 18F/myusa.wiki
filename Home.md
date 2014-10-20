@@ -7,6 +7,7 @@ Documentation, tips, and tricks for running MyUSA.
 
 # Development
 
+* [Administration](wiki/Administration) - How to enable users to be administrations while developing for MyUSA
 * [Database encryption](wiki/Database-Encryption) - How database encryption works and how to deal with migrations
 
 # Product Specs
