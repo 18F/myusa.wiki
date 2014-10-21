@@ -16,7 +16,7 @@ Questions:
 
 1. How do you un-make someone an admin?
 
-  `User.find_by_email('joe@polastre.com').has_no_role!(:owner, resource)`
+  `User.find_by_email('joe@polastre.com').has_no_role!(:admin)`
 
 1. What does this change to in the next rev of roles?
 
