@@ -16,4 +16,8 @@ Questions:
 
 1. How do you un-make someone an admin?
 
+  `User.find_by_email('joe@polastre.com').has_no_role!(:owner, Doorkeeper::Application.find_by_name('Midas')`
+
 1. What does this change to in the next rev of roles?
+
+  `User#has_role!(...)` changes to `User#grant_role!(...)` and `User#has_no_role!(...)` changes to `User#revoke_role!(...)`
