@@ -8,7 +8,7 @@ Audit entries are stored with a `UserAction` model.
 
 There are two ways to create an audit record:
 
-1. Add `audit on` to any model.  Typically you will want to trigger an audit record by setting hooks for `after_update`, `after_create`, and `before_destroy`.
+1. Add `audit_on` to any model.  Typically you will want to trigger an audit record by setting hooks for `after_update`, `after_create`, and `before_destroy`.
 
   Example: `audit_on :after_create, action: 'action_descriptor'`
 
