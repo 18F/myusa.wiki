@@ -6,6 +6,7 @@
 
 ### Needs...
 * Discovery `#F7D50B`
+* Research `#D4C5F9`
 * Design `#A75D81`
 * Develop `#ED8514`
 * Accept `#05B287`
