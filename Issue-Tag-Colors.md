@@ -3,6 +3,7 @@
 * Task `#78C14B`
 * Story `#AEDA93`
 * Epic `#DDF0D2`
+* Quick Win `#5319E7`
 
 ### Needs...
 * Discovery `#F7D50B`
