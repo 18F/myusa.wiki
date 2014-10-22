@@ -7,7 +7,7 @@ Documentation, tips, and tricks for running MyUSA.
 
 # Development
 
-* [Administration](wiki/Administration) - How to enable users to be administrations while developing for MyUSA
+* [Administration](wiki/Administration) - How to enable users to be administrators while developing for MyUSA
 * [Audit Records](wiki/Audit-Records) - How to record audit events in MyUSA
 * [Database encryption](wiki/Database-Encryption) - How database encryption works and how to deal with migrations
 
