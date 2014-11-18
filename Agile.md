@@ -73,6 +73,7 @@ We use the `P#` method of prioritization where `P0` is the most important issue 
 
 There are a few **special types**:
 
+1. **Quick Win**: A story that stands by itself, is well defined in scope, and doesn't require in-depth knowledge of how the product works.  The goal is that the public can volunteer, pick up, and complete the story.
 1. **Epic**: An overarching story that describes a suite of user needs, to later be broken down into individual stories.
 1. **Icebox**: An interesting idea, question, or story that is not necessary or of high priority right now, but should be re-evaluated in the future
 
