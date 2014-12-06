@@ -15,7 +15,7 @@ The encryption key is read by the application as the application is started so t
 
 # Symmetric Key Encryption
 
-The key used for encryption is a single symmetric key.  The key is used by the aes-256-cbc algorithm for both encryption and decryption.
+The key used for encryption is a single symmetric key.  The key is used by the aes-256-cbc algorithm for both encryption and decryption. The key is managed through Chef and [Citadel](https://github.com/balanced-cookbooks/citadel].
 
 
 # Fields Currently Being Encrypted
