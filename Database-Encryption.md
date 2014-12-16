@@ -12,6 +12,7 @@ A Ruby on Rails Gem called [attr_encrypted](https://github.com/attr-encrypted/at
 
 The encryption key is read by the application as the application is started so that it will be available by the runtime code.
 
+`attr_encrypted` leverages the [Ruby library for OpenSSL](http://ruby-doc.org/stdlib-2.0/libdoc/openssl/rdoc/OpenSSL.html) as its underlying engine for encryption and decryption.
 
 # Symmetric Key Encryption
 
@@ -73,4 +74,3 @@ Normal database migrations are unaffected.  There are a pair of migrations alrea
 * Changing a field from unencrypted to encrypted
 * Changing the encryption key
 * Changing the Gem or methodology of encrypting fields
-
