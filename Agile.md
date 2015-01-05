@@ -31,6 +31,8 @@ Issues are classified into one of the following needs:
 1. **Pull Request** (or PR) -- The implementation is underway and ready for feedback.  Note that implementations need not be complete to PR; the PR can be used to revise and get feedback on an in-progress implementation
 1. **Acceptance** (or Accept) -- The PR has been accepted and the original issue can be accepted by another team member that verifies the functionality
 
+When an issue needs content -- possibly for research, design, or development -- please add the **needs content** label.
+
 # Story Acceptance
 
 Stories should be accepted by the product owner (in the case of user stories) or another team member or original requestor (in the case of tasks).
@@ -67,6 +69,7 @@ We use the `P#` method of prioritization where `P0` is the most important issue 
 
 ## Classification into Types
 
+1. **Question**: This is a question that we want user research to answer.  The answer may lead to a story.
 1. **Story**: This is a [user story](http://pointnorth.io/#user-stories)
 1. **Bug**: A defect in the product
 1. **Task**: Something that needs to be done but doesn't add functionality to the product or fix a defect (e.g., set up a server instance)
