@@ -10,14 +10,10 @@ When developing for MyUSA, you may find it helpful to be an administrator.  To e
 
 1. Make the user an admin
 
-  `User.find(1).has_role!(:admin)`
+  `User.find(1).grant_role!(:admin)`
 
 Questions:
 
 1. How do you un-make someone an admin?
 
   `User.find_by_email('joe@polastre.com').revoke_role!(:admin)`
-
-1. What does this change to in the next rev of roles?
-
-  `User#has_role!(...)` changes to `User#grant_role!(...)` and `User#has_no_role!(...)` changes to `User#revoke_role!(...)`
