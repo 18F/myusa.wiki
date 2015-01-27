@@ -12,7 +12,7 @@ Documentation, tips, and tricks for running MyUSA.
 * [Database encryption](wiki/Database-Encryption) - How database encryption works and how to deal with migrations
 
 # User experience documentation
-
+* [Research and analysis](wiki/Research-Findings) - Most current answers to research questions
 * [User Authentication Workflow](wiki/User-Authentication-Workflow) - How users authenticate with MyUSA using a variety of mechanisms, options, and workflows
 
 # Legal stuff
