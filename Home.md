@@ -11,7 +11,7 @@ Documentation, tips, and tricks for running MyUSA.
 * [Audit Records](wiki/Audit-Records) - How to record audit events in MyUSA
 * [Database encryption](wiki/Database-Encryption) - How database encryption works and how to deal with migrations
 
-# Product Specs
+# User experience documentation
 
 * [User Authentication Workflow](wiki/User-Authentication-Workflow) - How users authenticate with MyUSA using a variety of mechanisms, options, and workflows
 
