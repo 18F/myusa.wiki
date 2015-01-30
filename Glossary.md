@@ -3,10 +3,10 @@ The glossary is where we define terms that are important to MyUSA *in context of
 See also the [idmanagement.gov glossary](http://www.idmanagement.gov/acronyms/).
 
 #### E-Authentication Guidance
-Otherwise known as [OMB memo M04-04](http://www.whitehouse.gov/sites/default/files/omb/memoranda/fy04/m04-04.pdf).  This document guides agencies on authentication policies for online government services. For the services to be secure and protect privacy, some type of identity verification or authentication is needed. This document most comprehensively describes the Levels of Assurance (LOA).  See [LOA](Level of Assurance (LOA)).
+Otherwise known as [OMB memo M04-04](http://www.whitehouse.gov/sites/default/files/omb/memoranda/fy04/m04-04.pdf).  This document guides agencies on authentication policies for online government services. For the services to be secure and protect privacy, some type of identity verification or authentication is needed. This document most comprehensively describes the Levels of Assurance (LOA).  See [LOA](#level-of-assurance-loa).
 
 #### FICAM
-Federal Identity, Credential, and Access Management. These are the federally approved standards for identity management, authentication, and issuing credentials.  See [E-Authentication](#E-Authentication Guidance).
+Federal Identity, Credential, and Access Management. These are the federally approved standards for identity management, authentication, and issuing credentials.  See [E-Authentication](#e-authentication-guidance).
 
 #### ICAM
 Identity, Credential, and Access Management. Despite the intention to use this as an industry term, the only people who use "ICAM" are the federal government. An ICAM system is the IT that implements the ICAM standards, defined by FICAM in the context of the federal government's use. Generally this refers to the login system, or whatever system is used to authenticate users.
