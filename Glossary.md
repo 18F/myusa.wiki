@@ -9,6 +9,8 @@ The Connect.Gov broker is mostly invisible to the user.  It provides access to L
 
 MyUSA plans to use the Connect.Gov broker to give users the choice of LOA1 providers (like Google or Yahoo).  If agencies need higher levels of assurance (LOA2-4), MyUSA can be a standardized pathway and user experience to acquire those credentials via Connect.Gov.
 
+See the [Connect.Gov website](http://www.connect.gov).
+
 #### Credential
 An object or data structure that authoritatively binds an identity to a token possessed and controlled by an individual.  See [FICAM Trust Framework](http://info.idmanagement.gov/2013/12/ficam-tfs-component-identity-services.html).
 
@@ -24,7 +26,7 @@ A CSP issues credentials for a person's verified identity.  CSPs often provide t
 Otherwise known as [OMB memo M04-04](http://www.whitehouse.gov/sites/default/files/omb/memoranda/fy04/m04-04.pdf).  This document guides agencies on authentication policies for online government services. For the services to be secure and protect privacy, some type of identity verification or authentication is needed. This document most comprehensively describes the Levels of Assurance (LOA).  See [LOA](#level-of-assurance-loa).
 
 #### Federal Cloud Credentialing Exchange (FCCX)
-The former name for Connect.Gov.  See [Connect.Gov](#connect-gov)
+The former name for Connect.Gov.  See [Connect.Gov](#connectgov)
 
 #### FICAM
 Federal Identity, Credential, and Access Management. These are the federally approved standards for identity management, authentication, and issuing credentials.  See [E-Authentication](#e-authentication-guidance).
