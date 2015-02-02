@@ -13,16 +13,18 @@ Identity, Credential, and Access Management. Despite the intention to use this a
 
 #### Level of Assurance (LOA)
 
-Defines the levels of trustworthyness for people using government services.  It ranges from no confidence in the asserted identity’s validity (LOA1) to very high confidence in the asserted identity’s validity (LOA4)
+Defines the levels of trustworthiness for people using government services.  It ranges from no confidence in the asserted identity’s validity (LOA1) to very high confidence in the asserted identity’s validity (LOA4)
 
-The level of assurance is dictated by assessing the impact of:
+When figuring out the level of assurance, the identity provider (IdP) or certifying agency must evaluate **all** of the following criteria for its impact on the person being verified:
 
-1. inconvenience, distress, or damage to standing or reputation, 
-1. financial loss,
-1. harm to agency programs or public interests,
-1. unauthorized release of sensitive information,
-1. personal safety, and
-1. civil or criminal violations.
+* inconvenience, distress, or damage to standing or reputation, 
+* financial loss,
+* harm to agency programs or public interests,
+* unauthorized release of sensitive information,
+* personal safety, and
+* civil or criminal violations.
+
+For the evaluation, the question is -- if someone had a credential, how much damage could they do?  If it is significant damage, then the person must have a high confidence credential (eg, LOA3) so that the chance that someone is certified incorrectly at that level is low.  
 
 MyUSA login is LOA1, since no identity proofing is performed. Matched up with Connect.Gov, higher levels of assurance including LOA2 and LOA3 can be achieved through identity verification. Be sure to see [OMB memo M04-04](http://www.whitehouse.gov/sites/default/files/omb/memoranda/fy04/m04-04.pdf) for more information.
 
