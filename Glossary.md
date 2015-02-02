@@ -20,7 +20,7 @@ Federal Identity, Credential, and Access Management. These are the federally app
 Identity, Credential, and Access Management. Despite the intention to use this as an industry term, the only people who use "ICAM" are the federal government. An ICAM system is the IT that implements the ICAM standards, defined by FICAM in the context of the federal government's use. Generally this refers to the login system, or whatever system is used to authenticate users.
 
 #### Identity Provider (IdP)
-An identity provider is a third-party entity that verifies the identity of an individual online and issues a credential that binds their virtual presence to their physical identity.  IdPs are often referred to as CSPs -- Credential Service Providers -- because they provide the same functionality.  IdPs are certified according to the FICAM Trust Framework, with a [good overview here](http://info.idmanagement.gov/2012/05/ficam-trust-framework-solutions-primer.html).
+An identity provider is a third-party entity that verifies the identity of an individual online and issues a credential that binds their virtual presence to their physical identity.  IdPs are often referred to as CSPs -- see [Credential Service Providers](#credential-service-provider-csp) -- because they provide the same functionality.  IdPs are certified according to the FICAM Trust Framework, with a [good overview here](http://info.idmanagement.gov/2012/05/ficam-trust-framework-solutions-primer.html).
 
 #### Level of Assurance (LOA)
 Defines the levels of trustworthiness for people using government services.  It ranges from no confidence in the asserted identity’s validity (LOA1) to very high confidence in the asserted identity’s validity (LOA4)
@@ -41,14 +41,14 @@ MyUSA login is LOA1, since no identity proofing is performed. Matched up with Co
 #### NIST
 [National Institute of Standards and Technology](http://nist.gov). NIST is the federal technology agency that works with industry to develop and apply technology, measurements, and standards.  NIST generally reviews policies or guidance from OMB and Congress, then conducts research, funds prototypes, and ultimately develops standards used by both government and industry. In some respects, they're like a U.S. government version of ISO. NIST is part of the U.S. Department of Commerce.
 
+#### Relying Party (RP)
+A relying party is the organization or application that is seeking a credential for a person.  These organizations _rely_ on the [IdPs](#identity-provider-idp) to identity proof the individual, provide attributes, and certify the level of assurance.  They are essentially the customer of Connect.Gov and IdPs.  MyUSA is a Relying Party to Connect.Gov, and agency or MyUSA client that requires a credential is also considered a Relying Party.
+
 # Undefined terms
 - OpenID/OpenID Connect _(I can take this one - Yoz)_
 - FCCX
 - Connect.gov
-- IdP
-- RP
 - Credential
-- The differences between the LOAs, what they need and how they impact us
 - personal data store
 - attribute (in context of identity provision, specifically) 
 - profile (in context of identity provision, specifically) 
