@@ -2,6 +2,13 @@ The glossary is where we define terms that are important to MyUSA *in context of
 
 See also the [idmanagement.gov glossary](http://www.idmanagement.gov/acronyms/).
 
+#### Connect.Gov
+The government program from USPS, GSA, and NIST to provide an identity broker.  The broker provides a standardized way for [RPs](https://github.com/18F/myusa/wiki/Glossary#relying-party-rp) to get credentials from [CSPs](#credential-service-provider-csp).  The RP does not know which CSP was chosen by the user to verify their identity, and the CSP does not know which RP is requesting the credential.  In this sense, the broker is "double blind".
+
+The Connect.Gov broker is mostly invisible to the user.  It provides access to LOA1 through LOA4 credentials, including using PIV (HSPD-12) cards.
+
+MyUSA plans to use the Connect.Gov broker to give users the choice of LOA1 providers (like Google or Yahoo).  If agencies need higher levels of assurance (LOA2-4), MyUSA can be a standardized pathway and user experience to acquire those credentials via Connect.Gov.
+
 #### Credential
 An object or data structure that authoritatively binds an identity to a token possessed and controlled by an individual.  See [FICAM Trust Framework](http://info.idmanagement.gov/2013/12/ficam-tfs-component-identity-services.html).
 
@@ -15,6 +22,9 @@ A CSP issues credentials for a person's verified identity.  CSPs often provide t
 
 #### E-Authentication Guidance
 Otherwise known as [OMB memo M04-04](http://www.whitehouse.gov/sites/default/files/omb/memoranda/fy04/m04-04.pdf).  This document guides agencies on authentication policies for online government services. For the services to be secure and protect privacy, some type of identity verification or authentication is needed. This document most comprehensively describes the Levels of Assurance (LOA).  See [LOA](#level-of-assurance-loa).
+
+#### Federal Cloud Credentialing Exchange (FCCX)
+The former name for Connect.Gov.  See [Connect.Gov](#connect-gov)
 
 #### FICAM
 Federal Identity, Credential, and Access Management. These are the federally approved standards for identity management, authentication, and issuing credentials.  See [E-Authentication](#e-authentication-guidance).
@@ -65,8 +75,6 @@ MyUSA acts as a Token Manager because it provides a unique id for every user but
 
 # Undefined terms
 - OpenID/OpenID Connect _(I can take this one - Yoz)_
-- FCCX
-- Connect.gov
 - personal data store
 - attribute (in context of identity provision, specifically) 
 - profile (in context of identity provision, specifically) 
