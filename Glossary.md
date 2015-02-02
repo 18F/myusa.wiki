@@ -2,6 +2,14 @@ The glossary is where we define terms that are important to MyUSA *in context of
 
 See also the [idmanagement.gov glossary](http://www.idmanagement.gov/acronyms/).
 
+#### Credential Service Provider (CSP)
+A CSP issues credentials for a person's verified identity.  CSPs often provide the following services:
+
+* Token Management Service
+* Authentication Service
+* Identity Proofing Service
+* Attribute Validation Service
+
 #### E-Authentication Guidance
 Otherwise known as [OMB memo M04-04](http://www.whitehouse.gov/sites/default/files/omb/memoranda/fy04/m04-04.pdf).  This document guides agencies on authentication policies for online government services. For the services to be secure and protect privacy, some type of identity verification or authentication is needed. This document most comprehensively describes the Levels of Assurance (LOA).  See [LOA](#level-of-assurance-loa).
 
@@ -11,8 +19,10 @@ Federal Identity, Credential, and Access Management. These are the federally app
 #### ICAM
 Identity, Credential, and Access Management. Despite the intention to use this as an industry term, the only people who use "ICAM" are the federal government. An ICAM system is the IT that implements the ICAM standards, defined by FICAM in the context of the federal government's use. Generally this refers to the login system, or whatever system is used to authenticate users.
 
-#### Level of Assurance (LOA)
+#### Identity Provider (IdP)
+An identity provider is a third-party entity that verifies the identity of an individual online and issues a credential that binds their virtual presence to their physical identity.  IdPs are often referred to as CSPs -- Credential Service Providers -- because they provide the same functionality.  IdPs are certified according to the FICAM Trust Framework, with a [good overview here](http://info.idmanagement.gov/2012/05/ficam-trust-framework-solutions-primer.html).
 
+#### Level of Assurance (LOA)
 Defines the levels of trustworthiness for people using government services.  It ranges from no confidence in the asserted identity’s validity (LOA1) to very high confidence in the asserted identity’s validity (LOA4)
 
 When figuring out the level of assurance, the identity provider (IdP) or certifying agency must evaluate **all** of the following criteria for its impact on the person being verified:
