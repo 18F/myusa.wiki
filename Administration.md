@@ -1,8 +1,8 @@
 When developing for MyUSA, you may find it helpful to be an administrator.  To enable a user as administrator, follow these steps:
 
-1. Open a rails console
+1. Open a rails console. If not running in a local dev environment, you may need to specify the correct environment for the server (`staging` or `production`)
 
-  `bundle exec rails console`
+  `bundle exec rails console [environment]`
 
 1. Find your user account
 
